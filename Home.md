@@ -2,8 +2,8 @@
 knockout jquery  table plugin (ko表格插件)
 # 插件介绍
 此插件是一个动态生成表格插件，插件依赖boostrap3,jquery,knockout(简称：ko)
-#表格样式
-
+#生成的表格
+![生成的表格](https://github.com/lj1024/kogrid/blob/master/%E7%A4%BA%E4%BE%8B.png)
 #使用方法
 ##1.引入js和css文件
 `<link rel="stylesheet" href="resources/bootstrap/css/bootstrap.min.css">`  
