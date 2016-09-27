@@ -55,17 +55,17 @@ knockout jquery  table plugin (ko表格插件)
 		`} ]`  
 	`}); `  
   这样就初始化出来表格  
-  ##3.加载数据  
+##3.加载数据  
   ` $('#test').kogrid('load');`  
   //或者带请求参数的加载数据  
  ` $('#test').kogrid('load',{'name':'lisi','age':1});`  
-  ##4.重新加载当前页数据  
+##4.重新加载当前页数据  
   `$('#test').kogrid('reload');`  
-  ##5.获取选中行数据  
+##5.获取选中行数据  
    `$('#test').kogrid('getSelectRow');`  
-  ##6.获取当前页所有数据  
+##6.获取当前页所有数据  
   ` $('#test').kogrid('getRows');`  
-  ##7.最后强调下ajax返回的数据格式：  
+##7.最后强调下ajax返回的数据格式：  
   {"result":"OK",//是否请求成功  
   "totalCount":1000,//数据总数  
   "records":[{"username":"1","password":"1","address":null,"rememberme":null,"sex":null},...],//当前页显示数据  
