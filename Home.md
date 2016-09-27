@@ -6,8 +6,8 @@ knockout jquery  table plugin (ko表格插件)
 ![生成的表格](https://github.com/lj1024/kogrid/blob/master/%E7%A4%BA%E4%BE%8B.png)
 #使用方法
 ##1.引入js和css文件
-`<link rel="stylesheet" href="resources/bootstrap/css/bootstrap.min.css">`  
-`<link rel="stylesheet" href="resources/bootstrap/css/bootstrap-theme.min.css">`  
+`<link rel="stylesheet" href="/resources/bootstrap/css/bootstrap.min.css">`  
+`<link rel="stylesheet" href="/resources/bootstrap/css/bootstrap-theme.min.css">`  
 `<link rel="stylesheet" href="/resources/kotable/kogrid.css">`  
 `<script src="/resources/jquery/jquery-1.11.3.js"></script>`  
 `<script src="/resources/bootstrap/js/bootstrap.js"></script>`  
@@ -48,7 +48,7 @@ knockout jquery  table plugin (ko表格插件)
 			`field : 'password',`  
 		`}, {`  
 			`title : '操作',`  
-			`display : function(data, ele) {`  
+			`display : function(data, ele) {//使用此方法可以自定义列显示内容,data为当前行数据,ele为当前td标签`  
 				`var $div=$("<span>"+data.username+data.password+"</span>");`   
 				`return $div;`  
 			`}`  
