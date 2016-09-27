@@ -53,7 +53,6 @@ knockout jquery  table plugin (ko表格插件)
 				`return $div;`  
 			`}`  
 		`} ]`  
-
 	`}); `  
   这样就初始化出来表格  
   ##3.加载数据  
