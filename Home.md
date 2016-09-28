@@ -35,7 +35,24 @@ knockout jquery  table plugin (ko表格插件)
 `<div id="test" class="container table-responsive"></div>`  
 然后调用：  
 `$('#test').kogrid( {`  
-		`//是否添加复选框`  
+                `toolbar:{//添加工具栏 ` 
+			 `'title':'用户表',//工具栏标题`  
+			 `'items':[//工具栏包含的工具`  
+			        `{`
+			        `html:"<span class='glyphicon glyphicon-download-alt' aria-hidden='true'></span>Star",`  
+			        `click:function(){`  
+			             `console.log($('#test').kogrid('getRows'));`  
+			              `}`  
+			        `},`  
+			        `{`  
+			        `html:"<span class='glyphicon glyphicon-star' aria-hidden='true'></span> Star",`  
+			        `click:function(data,event){`  
+			        	`console.log($('#test').kogrid('getSelectRow'));`  
+			            `}`  
+			        `}`  
+			        `]`  
+		 `},`  
+		`//是否添加复选框`    
 		`checkBox:true,`  
 		`//是否分页`  
 		`paging:true,`  
@@ -63,12 +80,33 @@ knockout jquery  table plugin (ko表格插件)
 			`field : 'password',`  
 		`}, {`  
 			`title : '操作',`  
-			`display : function(data, ele) {//使用此方法可以自定义列显示内容,data为当前行数据,ele为当前td标签`  
-				`var $div=$("<span>"+data.username+data.password+"</span>");`   
-				`return $div;`  
-			`}`  
-		`} ]`  
-	`}); `  
+			`display : function(data, ele) {//使用此方法可以自定义列显示内容或者添加子表格,data为当前行数据,ele为当前td标签`  
+			`var $div=$("<span></span>");`  
+			`var $a = $("<a href='javascript:void(0)'>子表格</a>");`  
+			`$a.click(function(){`  
+				`//初始化子表格`  
+				`$('#test').kogrid('childGrid',ele,{`  
+						 `paging:false,`  
+						`'ajax':{`  
+							`url:'<s:url value='/'/>'+'customerad/koTestData',`  
+							`type:'post',`  
+						`},`  
+						`'columns' : [ {`  
+							`title : '姓名',`  
+							`column : 'user_name',`  
+							`field : 'username',`  
+							`sort:true,`  
+						`}, {`  
+							`title : '密码',`  
+							`column : 'pass_word',`  
+							`field : 'password',`  
+							`sort:true,`  
+						`}]`  
+					`});`  
+					`//子表格加载数据`  
+					`$('#test').kogrid('childLoad',ele,{'name':'lisi'});`  
+		`} ]`    
+	`}); `    
   这样就初始化出来表格  
 ##3.加载数据  
   ` $('#test').kogrid('load');`  
