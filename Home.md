@@ -14,7 +14,10 @@ knockout jquery  table plugin (ko表格插件)
 * 添加子表格  
  
 #生成的表格样式
+基本的表格样式  
 ![生成的表格](https://github.com/lj1024/kogrid/blob/master/%E7%A4%BA%E4%BE%8B.png)  
+
+带子表格的表格样式  
 ![带子表格的表格](https://github.com/lj1024/kogrid/blob/master/%E5%B8%A6%E5%AD%90%E8%A1%A8%E6%A0%BC%E7%A4%BA%E4%BE%8B.png)
 #使用方法
 ##1.引入js和css文件
