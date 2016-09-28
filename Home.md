@@ -2,6 +2,11 @@
 knockout jquery  table plugin (ko表格插件)
 # 插件介绍
 此插件是一个动态生成表格插件，插件依赖boostrap3,jquery,knockout(简称：ko)
+#包含功能
+* 选择性添加复选框
+* 选择性添加分页
+* 选择性添加排序(支持多列,按照前后顺序排序)
+* 添加子表格
 #生成的表格
 ![生成的表格](https://github.com/lj1024/kogrid/blob/master/%E7%A4%BA%E4%BE%8B.png)
 #使用方法
