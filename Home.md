@@ -34,10 +34,10 @@ knockout jquery  table plugin (ko表格插件)
 首先需要一个承载容器，这里我用一个div  
 `<div id="test" class="container table-responsive"></div>`  
 然后调用：  
-`$('#test').kogrid( {`  
-                `toolbar:{//添加工具栏 ` 
-			 `'title':'用户表',//工具栏标题`  
-			 `'items':[//工具栏包含的工具`  
+`$('#test').kogrid( {`    
+                `toolbar:{//添加工具栏 `   
+			 `'title':'用户表',//工具栏标题`    
+			 `'items':[//工具栏包含的工具`    
 			        `{`
 			        `html:"<span class='glyphicon glyphicon-download-alt' aria-hidden='true'></span>Star",`  
 			        `click:function(){`  
